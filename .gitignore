@@ -1,0 +1,19 @@
+# Node.js
+
+node\_modules/
+dist/
+.env
+
+# IDE
+
+.idea/
+.vscode/
+
+# Logs
+
+npm-debug.log\*
+yarn-debug.log\*
+yarn-error.log\*
+
+```
+.DS_Store
