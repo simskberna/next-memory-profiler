@@ -1,0 +1,29 @@
+{
+  "name": "next-memory-profiler",
+  "version": "0.1.1",
+  "description": "Next.js projelerinde memory leak ve heap kullanımını ölçen CLI aracı",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "next-memory-profiler": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --external playwright --external playwright-core --external chromium-bidi",
+    "start": "node ./dist/index.js"
+  },
+  "keywords": [
+    "nextjs",
+    "memory",
+    "heap",
+    "cli",
+    "memory-leak"
+  ],
+  "author": "Berna Şimşek",
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.5.0",
+    "typescript": "^5.2.2",
+    "playwright": "^1.41.0"
+  }
+}
